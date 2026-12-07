@@ -22,20 +22,36 @@ The aim of this experiment is to use Generative AI with different prompting tech
 
 ### Conclusion 
 ### 1. Straight-forward Prompting:
-   
+  **EXAMPLE 1** 
+  
    PROMPT: 
-   
-   Write a blog on the topic "Applications and Importance of Machine Learning". Explain what machine learning is, how it works, its different types, applications, advantages, disadvantages, and future scope. Use simple English and organize the blog with a suitable title, introduction, headings, and conclusion. Keep the content around 100 words.
+ > Write a blog on the topic "Applications and Importance of Machine Learning". Explain what machine learning is, how it works, its different types, applications, advantages, disadvantages, and future scope. Use simple English and organize the blog with a suitable title, introduction, headings, and conclusion. Keep the content around 100 words.
  
    RESULT:
    
    Applications and Importance of Machine Learning
 Machine Learning (ML) is a branch of Artificial Intelligence that allows computers to learn from data and make decisions without being directly programmed. It works by analyzing data, identifying patterns, and making predictions. The three main types are Supervised Learning, Unsupervised Learning, and Reinforcement Learning. Machine Learning is widely used in healthcare, banking, education, online shopping, and self-driving cars. Its advantages include saving time, improving accuracy, and automating tasks. However, it requires large amounts of data and may sometimes produce incorrect results. In the future, Machine Learning will play an important role in robotics, healthcare, automation, and smart technologies.
 
+ **EXAMPLE 2**
+
+Prompt:
+
+> Write a blog on the topic "The Impact of Internet of Things (IoT) in Everyday Life". Explain what IoT is, how it works, its applications, advantages, disadvantages, and future scope. Use simple English and organize the blog with a suitable title, introduction, headings, and conclusion. Keep the content around 150 words.
+
+Response:
+
+The Internet of Things (IoT) is a technology that connects physical devices to the internet. These devices collect and share data to perform tasks automatically. IoT works using sensors, internet connections, and smart devices.
+
+IoT is used in smart homes, healthcare, agriculture, transportation, and industries. Smart watches monitor health, while smart home devices control lights and fans automatically. In agriculture, IoT helps monitor soil moisture and water plants.
+
+The main advantages of IoT are automation, time saving, improved efficiency, and remote monitoring. However, it also has disadvantages such as security risks, privacy issues, and internet dependency.
+
+In the future, IoT will improve smart cities, healthcare, and industrial automation. Overall, IoT makes everyday life easier, smarter, and more connected.
+
 ### 2. Tabular Format Prompting:
+**EXAMPLE 1**
 
 PROMPT:
-
 ```
 Create a blog on "Applications and Importance of Machine Learning".
 
@@ -60,23 +76,71 @@ RESULT:
 | Transportation  | Helps self-driving vehicles                  | Improved safety       |
 | E-commerce      | Recommends products to customers             | Better user experience|
 
+**EXAMPLE 2**
+
+Prompt:
+```
+Create a blog on "The Impact of Internet of Things (IoT) in Everyday Life".
+
+Present five major applications of IoT in a table with these columns:
+
+1. Application
+2. How it is used
+3. Advantages
+```
+Response:
+
+IoT connects everyday devices to the internet and allows them to exchange information automatically.
+
+| Application | How it is Used | Advantages |
+|---|---|---|
+| Smart Homes | Controls lights, fans, and appliances | Saves energy |
+| Healthcare | Monitors patient health using smart devices | Remote monitoring |
+| Agriculture | Monitors soil moisture and weather | Saves water |
+| Transportation | Tracks vehicles and traffic | Better traffic management |
+| Industries | Monitors machines and equipment | Improves productivity |
 
 ### 3.Preceding Question Prompting
+
+**EXAMPLE 1**
+
 PROMPT-1:
 
-How does Machine Learning help computers learn from data and make predictions without being explicitly programmed for every task? What are its major applications in our daily lives?
+> How does Machine Learning help computers learn from data and make predictions without being explicitly programmed for every task? What are its major applications in our daily lives?
 
 RESULT:
  Machine Learning (ML) is a branch of Artificial Intelligence that allows computers to learn from data and make predictions without being explicitly programmed for every task. It works by collecting data, identifying patterns, and using those patterns to predict results. As more data is provided, the system can improve its performance. The three main types are Supervised Learning, Unsupervised Learning, and Reinforcement Learning. For example, Machine Learning helps computers recognize images and understand user behaviour.
 
 PROMPT-2:
 
-Based on these question, write a detailed blog titled "Applications and Importance of Machine Learning".
+> Based on these question, write a detailed blog titled "Applications and Importance of Machine Learning".
 
 RESULT:
 Machine Learning has many applications in our daily lives. In healthcare, it helps detect diseases. In banking, it identifies fraudulent transactions. In education, it provides personalized learning. In transportation, it supports self-driving vehicles and traffic prediction. Online shopping platforms use it to recommend products. It is also used in voice assistants, face recognition, email spam detection, and movie recommendations. Thus, Machine Learning makes our daily activities easier, faster, and smarter.
 
+**EXAMPLE 2**
+
+Prompt:
+
+> How does the Internet of Things connect everyday devices to the internet, and how does it help people in their daily activities?
+
+> Based on this question, write a blog titled "The Impact of Internet of Things (IoT) in Everyday Life". Include its working principle, major applications, advantages, disadvantages, and future scope. Use simple English and keep the content around 150 words.
+
+Response:
+
+The Impact of Internet of Things (IoT) in Everyday Life
+
+The Internet of Things (IoT) connects physical devices to the internet, allowing them to collect and exchange data. It works through sensors, software, and internet connectivity. These devices can communicate and perform tasks with minimum human effort.
+
+IoT is used in smart homes to control appliances, in healthcare to monitor patients, and in agriculture to check soil conditions. It is also used in transportation for vehicle tracking and traffic management.
+
+IoT saves time, reduces human effort, improves efficiency, and supports remote monitoring. However, security risks, privacy problems, and internet dependency are some of its disadvantages.
+
+In the future, IoT will play an important role in smart cities, automation, and advanced healthcare. It will make everyday activities more convenient and efficient.
+
 ### 4.Missing Word Prompting:
+**EXAMPLE 1**
+
 PROMPT:
 ```
 Complete the following sentences by filling in the missing words and use the completed information to generate a blog.
@@ -105,6 +169,29 @@ Disease detection and prediction.
 
 
 Data privacy, bias, and data quality issues.
+
+**EXAMPLE 2**
+
+Prompt:
+```
+Complete the following sentences by filling in the missing words:
+
+1. IoT stands for __________.
+2. IoT connects physical devices through the __________.
+3. IoT devices collect information using __________.
+4. Smart watches are an example of IoT in __________.
+5. One major disadvantage of IoT is __________.
+```
+
+Response:
+
+IoT stands for Internet of Things. It connects physical devices through the internet and allows them to exchange information. These devices collect information using sensors. Smart watches are an example of IoT in healthcare.
+
+IoT is widely used in smart homes, agriculture, transportation, and industries. It helps control home appliances, monitor crops, track vehicles, and improve industrial performance.
+
+The main advantages of IoT are automation, time saving, remote monitoring, and improved efficiency. However, security and privacy risks are major disadvantages. Internet connectivity is also required for many IoT applications.
+
+In the future, IoT will support smart cities, advanced healthcare, and industrial automation. It will make everyday activities easier and more convenient.
 
 ### Evaluation Using Quality-Based Evaluation Method:
 The four prompting techniques can be evaluated using a quality-based scoring method.
