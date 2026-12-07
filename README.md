@@ -23,10 +23,10 @@ The aim of this experiment is to use Generative AI with different prompting tech
 ### Conclusion 
 ### 1. Straight-forward Prompting:
    
-   PROMPT:      
-  ``` 
+   PROMPT: 
+   
    Write a blog on the topic "Applications and Importance of Machine Learning". Explain what machine learning is, how it works, its different types, applications, advantages, disadvantages, and future scope. Use simple English and organize the blog with a suitable title, introduction, headings, and conclusion. Keep the content around 100 words.
-  ``` 
+ 
    RESULT:
    
    Applications and Importance of Machine Learning
@@ -62,15 +62,17 @@ RESULT:
 
 
 ### 3.Preceding Question Prompting
-PROMPT:
-~~~
+PROMPT-1:
+
 How does Machine Learning help computers learn from data and make predictions without being explicitly programmed for every task? What are its major applications in our daily lives?
-~~~
+
 RESULT:
  Machine Learning (ML) is a branch of Artificial Intelligence that allows computers to learn from data and make predictions without being explicitly programmed for every task. It works by collecting data, identifying patterns, and using those patterns to predict results. As more data is provided, the system can improve its performance. The three main types are Supervised Learning, Unsupervised Learning, and Reinforcement Learning. For example, Machine Learning helps computers recognize images and understand user behaviour.
-~~~
+
+PROMPT-2:
+
 Based on these question, write a detailed blog titled "Applications and Importance of Machine Learning".
-~~~
+
 RESULT:
 Machine Learning has many applications in our daily lives. In healthcare, it helps detect diseases. In banking, it identifies fraudulent transactions. In education, it provides personalized learning. In transportation, it supports self-driving vehicles and traffic prediction. Online shopping platforms use it to recommend products. It is also used in voice assistants, face recognition, email spam detection, and movie recommendations. Thus, Machine Learning makes our daily activities easier, faster, and smarter.
 
